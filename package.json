@@ -45,7 +45,7 @@
     "opinionated-eslint-config": "^0.2.0",
     "simple-git": "^4.1.0",
     "tsx": "^4.23.15",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "husky": {
     "hooks": {
